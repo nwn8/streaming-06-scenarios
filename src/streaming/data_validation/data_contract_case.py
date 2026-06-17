@@ -55,6 +55,8 @@ SALES_REQUIRED_FIELDS: Final[list[str]] = [
     "payment_method",
 ]
 
+BITCOIN_REQUIRED_FIELDS: Final[list[str]] = ["symbol", "name", "price", "timestamp"]
+
 SALES_OPTIONAL_FIELDS: Final[list[str]] = [
     "is_new_customer",
     "device_type",

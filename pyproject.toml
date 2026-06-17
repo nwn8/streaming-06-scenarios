@@ -24,6 +24,7 @@ dependencies = [
     "duckdb", # WHY: In-memory database for testing and prototyping.
     "matplotlib", # WHY: Static plotting library for quick visualizations.
     "python-dotenv", # WHY: Load environment variables from .env files for configuration.
+    "requests>=2.34.2",
 ]
 
 [project.optional-dependencies]
