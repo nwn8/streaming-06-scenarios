@@ -1,3 +1,14 @@
+# Author
+Nathan S.
+
+Instructions to run custom project
+
+1. Copy Repo and run Kafka and Topic as usual
+2. Run Kafka_producer_Bitcoin.py
+3. Run Kafka_consumer_Bitcoin.py
+
+you will get a live feed of bitcoin price. 
+
 # streaming-06-scenarios
 
 [![API Reference](https://img.shields.io/badge/API--Utils-datafun--streaming-purple)](https://denisecase.github.io/datafun-streaming/api/)
